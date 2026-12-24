@@ -1,56 +1,56 @@
 # AI Coding Assistant Plugin Rankings
 
-Updated 2026-12-23T09:29:29Z. Source data in `data/`, history in `data` branch.
+Updated 2026-12-24T09:46:49Z. Source data in `data/`, history in `data` branch.
 
 ## Top 20 trending (24h)
 
 | Rank | Plugin | Description | Assistants | Stars | 24h | 7d | Category |
 |---:|---|---|---|---:|---:|---:|---|
-| 1 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platfo… | Claude Code | 167,806 | +1,176 | +3,422 | — |
-| 2 | [mattpocock-skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Claude Code | 355,774 | +773 | +6,661 | — |
-| 3 | [ecc](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research… | Claude Code, Codex CLI, Cursor | 327,102 | +568 | +3,344 | — |
-| 4 | [superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Claude Code | 342,584 | +537 | +3,605 | — |
-| 5 | [antigravity-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c… | Claude Code, Codex CLI, Cursor | 54,434 | +533 | +2,847 | — |
-| 6 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is… | Claude Code | 32,298 | +455 | +2,083 | — |
-| 7 | [graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.… | Claude Code, Codex CLI, Cursor | 164,181 | +435 | +2,573 | — |
-| 8 | [google-skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | Claude Code | 26,921 | +414 | +758 | — |
-| 9 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check inst… | Claude Code | 132,638 | +410 | +2,781 | — |
-| 10 | [archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, A… | Claude Code, Codex CLI | 113,517 | +378 | +2,218 | — |
-| 11 | [anthropics-skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Claude Code | 211,075 | +360 | +2,464 | — |
-| 12 | [explainer-video](https://github.com/doorlessai/explainer-video) | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Bl… | Claude Code, Codex CLI, Cursor | 5,564 | +353 | — | — |
-| 13 | [unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | Claude Code | 33,103 | +332 | +2,403 | — |
-| 14 | [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | Claude Code | 83,721 | +329 | +2,391 | — |
-| 15 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouT… | Claude Code | 86,933 | +309 | +1,970 | — |
-| 16 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Claude Code | 275,595 | +258 | +2,190 | — |
-| 17 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official… | Claude Code | 40,863 | +241 | +1,453 | — |
-| 18 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub,… | Claude Code | 123,087 | +239 | +1,902 | — |
-| 19 | [hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | Claude Code, Codex CLI, Cursor | 72,215 | +231 | +1,479 | — |
-| 20 | [context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL… | Claude Code, Codex CLI, GitHub Copilot | 44,027 | +227 | +2,412 | — |
+| 1 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platfo… | Claude Code | 169,047 | +1,241 | +4,301 | — |
+| 2 | [mattpocock-skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Claude Code | 356,540 | +766 | +6,436 | — |
+| 3 | [ecc](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research… | Claude Code, Codex CLI, Cursor | 327,641 | +539 | +3,556 | — |
+| 4 | [superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Claude Code | 343,085 | +501 | +3,700 | — |
+| 5 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check inst… | Claude Code | 133,086 | +448 | +2,961 | — |
+| 6 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is… | Claude Code | 32,740 | +442 | +2,313 | — |
+| 7 | [explainer-video](https://github.com/doorlessai/explainer-video) | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Bl… | Claude Code, Codex CLI, Cursor | 5,985 | +421 | — | — |
+| 8 | [anthropics-skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Claude Code | 211,471 | +396 | +2,602 | — |
+| 9 | [antigravity-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c… | Claude Code, Codex CLI, Cursor | 54,804 | +370 | +3,162 | — |
+| 10 | [graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.… | Claude Code, Codex CLI, Cursor | 164,501 | +320 | +2,598 | — |
+| 11 | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | Claude Code | 64,426 | +307 | +586 | — |
+| 12 | [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | Claude Code | 84,025 | +304 | +2,395 | — |
+| 13 | [emilkowalski-skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Claude Code | 67,820 | +294 | +1,620 | — |
+| 14 | [unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | Claude Code | 33,395 | +292 | +2,350 | — |
+| 15 | [archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, A… | Claude Code, Codex CLI | 113,801 | +284 | +2,161 | — |
+| 16 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth enginee… | Claude Code | 68,198 | +281 | +1,390 | — |
+| 17 | [google-skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | Claude Code | 27,202 | +281 | +1,009 | — |
+| 18 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouT… | Claude Code | 87,210 | +277 | +1,999 | — |
+| 19 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Claude Code | 275,850 | +255 | +2,148 | — |
+| 20 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub,… | Claude Code | 123,318 | +231 | +1,761 | — |
 
 ## Top 20 all-time (stars)
 
 | Rank | Plugin | Description | Assistants | Stars | 24h | 7d | Category |
 |---:|---|---|---|---:|---:|---:|---|
-| 1 | [mattpocock-skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Claude Code | 355,774 | +773 | +6,661 | — |
-| 2 | [superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Claude Code | 342,584 | +537 | +3,605 | — |
-| 3 | [ecc](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research… | Claude Code, Codex CLI, Cursor | 327,102 | +568 | +3,344 | — |
-| 4 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Claude Code | 275,595 | +258 | +2,190 | — |
-| 5 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations… | Claude Code | 242,767 | +209 | +1,268 | — |
-| 6 | [anthropics-skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Claude Code | 211,075 | +360 | +2,464 | — |
-| 7 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platfo… | Claude Code | 167,806 | +1,176 | +3,422 | — |
-| 8 | [graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.… | Claude Code, Codex CLI, Cursor | 164,181 | +435 | +2,573 | — |
-| 9 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | Claude Code | 149,027 | +172 | — | — |
-| 10 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check inst… | Claude Code | 132,638 | +410 | +2,781 | — |
-| 11 | [caveman](https://github.com/JuliusBrussee/caveman) | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers,… | Claude Code | 128,341 | +182 | +1,324 | — |
-| 12 | [agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | Claude Code | 126,359 | +198 | +1,154 | — |
-| 13 | [claude-mem](https://github.com/thedotmack/claude-mem) | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during ses… | Claude Code, Codex CLI, GitHub Copilot | 123,900 | +115 | +809 | — |
-| 14 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub,… | Claude Code | 123,087 | +239 | +1,902 | — |
-| 15 | [archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, A… | Claude Code, Codex CLI | 113,517 | +378 | +2,218 | — |
-| 16 | [open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototy… | Claude Code, Codex CLI, GitHub Copilot, Cursor | 113,172 | +92 | +746 | — |
-| 17 | [career-ops](https://github.com/career-ops-hq/career-ops) | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job po… | Claude Code | 90,175 | +188 | +1,269 | — |
-| 18 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouT… | Claude Code | 86,933 | +309 | +1,970 | — |
-| 19 | [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | Claude Code | 83,721 | +329 | +2,391 | — |
-| 20 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Claude Code | 82,108 | +50 | +368 | — |
+| 1 | [mattpocock-skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Claude Code | 356,540 | +766 | +6,436 | — |
+| 2 | [superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Claude Code | 343,085 | +501 | +3,700 | — |
+| 3 | [ecc](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research… | Claude Code, Codex CLI, Cursor | 327,641 | +539 | +3,556 | — |
+| 4 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Claude Code | 275,850 | +255 | +2,148 | — |
+| 5 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations… | Claude Code | 242,942 | +175 | +1,307 | — |
+| 6 | [anthropics-skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Claude Code | 211,471 | +396 | +2,602 | — |
+| 7 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platfo… | Claude Code | 169,047 | +1,241 | +4,301 | — |
+| 8 | [graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.… | Claude Code, Codex CLI, Cursor | 164,501 | +320 | +2,598 | — |
+| 9 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | Claude Code | 149,207 | +180 | — | — |
+| 10 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check inst… | Claude Code | 133,086 | +448 | +2,961 | — |
+| 11 | [caveman](https://github.com/JuliusBrussee/caveman) | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers,… | Claude Code | 128,527 | +186 | +1,371 | — |
+| 12 | [agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | Claude Code | 126,554 | +195 | +1,183 | — |
+| 13 | [claude-mem](https://github.com/thedotmack/claude-mem) | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during ses… | Claude Code, Codex CLI, GitHub Copilot | 124,001 | +101 | +818 | — |
+| 14 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub,… | Claude Code | 123,318 | +231 | +1,761 | — |
+| 15 | [archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, A… | Claude Code, Codex CLI | 113,801 | +284 | +2,161 | — |
+| 16 | [open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototy… | Claude Code, Codex CLI, GitHub Copilot, Cursor | 113,351 | +179 | +808 | — |
+| 17 | [career-ops](https://github.com/career-ops-hq/career-ops) | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job po… | Claude Code | 90,379 | +204 | +1,317 | — |
+| 18 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouT… | Claude Code | 87,210 | +277 | +1,999 | — |
+| 19 | [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | Claude Code | 84,025 | +304 | +2,395 | — |
+| 20 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Claude Code | 82,163 | +55 | +380 | — |
 
 ## By assistant
 
